@@ -39,6 +39,12 @@ const PATHS = [
     href: '/blog/dogs-fireworks-uk-calm-safe-plan',
     label: 'Make a calm household plan',
   },
+  {
+    title: 'Christmas food, guests & winter safety',
+    text: 'Prevent toxic-food access, protect routine, create a quiet retreat and make darker winter walks safer.',
+    href: '/blog/dog-christmas-safety-uk',
+    label: 'Use the Christmas safety plan',
+  },
 ]
 
 const FUTURE_AREAS = [
