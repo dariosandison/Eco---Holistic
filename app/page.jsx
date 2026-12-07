@@ -59,14 +59,27 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="content-shell pb-2" aria-labelledby="seasonal-home-guidance">
-        <div className="grid gap-5 border border-[rgba(18,59,50,.16)] bg-[#f1eee5] p-6 md:grid-cols-[1fr_auto] md:items-center md:p-8">
+      <section className="content-shell pb-2" aria-labelledby="seasonal-guidance">
+        <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="eyebrow">Useful now · condensation season</p>
-            <h2 id="seasonal-home-guidance" className="mt-2 font-serif text-[clamp(1.8rem,3vw,2.8rem)] font-normal leading-tight tracking-[-.035em] text-[var(--brand-dark)]">Measure the moisture before buying a machine.</h2>
-            <p className="mt-3 max-w-3xl text-sm leading-7 text-[#5b655e]">Separate occasional window condensation from persistent high humidity, damp or a building defect. The winter guide starts with ventilation and source control, then explains when a dehumidifier may genuinely help.</p>
+            <p className="eyebrow">Useful now</p>
+            <h2 id="seasonal-guidance" className="mt-2 font-serif text-[clamp(1.8rem,3vw,2.8rem)] font-normal leading-tight tracking-[-.035em] text-[var(--brand-dark)]">Two timely household decisions.</h2>
           </div>
-          <Link href="/blog/winter-humidity-guide" className="btn-primary md:justify-self-end">Use the winter humidity guide</Link>
+          <p className="max-w-xl text-sm leading-7 text-[#5b655e]">Practical seasonal guidance that starts with prevention and no-spend actions.</p>
+        </div>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <article className="flex flex-col border border-[rgba(18,59,50,.16)] bg-[#f1eee5] p-6 md:p-8">
+            <p className="eyebrow">Condensation season</p>
+            <h3 className="mt-2 font-serif text-[clamp(1.6rem,2.4vw,2.35rem)] font-normal leading-tight tracking-[-.03em] text-[var(--brand-dark)]">Measure the moisture before buying a machine.</h3>
+            <p className="mt-3 flex-1 text-sm leading-7 text-[#5b655e]">Separate occasional window condensation from persistent high humidity, damp or a building defect. Start with ventilation and source control, then decide whether a dehumidifier may genuinely help.</p>
+            <Link href="/blog/winter-humidity-guide" className="btn-primary mt-6 self-start">Use the winter humidity guide</Link>
+          </article>
+          <article className="flex flex-col border border-[rgba(18,59,50,.16)] bg-[#edf2ec] p-6 md:p-8">
+            <p className="eyebrow">Dogs at Christmas</p>
+            <h3 className="mt-2 font-serif text-[clamp(1.6rem,2.4vw,2.35rem)] font-normal leading-tight tracking-[-.03em] text-[var(--brand-dark)]">Remove the predictable festive hazards.</h3>
+            <p className="mt-3 flex-1 text-sm leading-7 text-[#5b655e]">Check toxic foods, wrapped gifts, decorations, visitor routines and winter walks. The guide also explains what information to keep ready if you need to call a vet.</p>
+            <Link href="/blog/dog-christmas-safety-uk" className="btn-primary mt-6 self-start">Use the Christmas dog-safety plan</Link>
+          </article>
         </div>
       </section>
 
